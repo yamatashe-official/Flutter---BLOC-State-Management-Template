@@ -67,7 +67,7 @@ The Bloc implementation is located in the `lib/bloc/` folder. It separates the l
 
 | Cubit Example                           | Bloc Example                          |
 | --------------------------------------- | ------------------------------------- |
-| ![Cubit](screenshots/cubit_example.png) | ![Bloc](screenshots/bloc_example.png) |
+| ![Cubit](bloc_state_management_template/screenshots/cubit_example.png) | ![Bloc](bloc_state_management_template/screenshots/bloc_example.png) |
 
 ## Contributing
 
